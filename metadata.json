@@ -1,0 +1,11 @@
+{
+  "name": "Elite Core Advisory LLC",
+  "description": "Premium corporate services and business formation advisory firm based in the UAE. Features real-time setup simulators, interactive VAT/Corporate Tax calculators, bilingual English-Arabic support, and secure client boarding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
